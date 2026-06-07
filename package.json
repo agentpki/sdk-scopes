@@ -1,0 +1,59 @@
+{
+  "name": "@agentpki/scopes",
+  "version": "0.1.0",
+  "description": "Pre-built capability scope templates for AgentPKI passports. Standardizes scope strings across the ecosystem so issuers, agents, and verifiers all speak the same language.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./commerce": {
+      "import": "./dist/commerce.js",
+      "types": "./dist/commerce.d.ts"
+    },
+    "./scheduling": {
+      "import": "./dist/scheduling.js",
+      "types": "./dist/scheduling.d.ts"
+    },
+    "./news": {
+      "import": "./dist/news.js",
+      "types": "./dist/news.d.ts"
+    },
+    "./medical": {
+      "import": "./dist/medical.js",
+      "types": "./dist/medical.d.ts"
+    },
+    "./financial": {
+      "import": "./dist/financial.js",
+      "types": "./dist/financial.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test"
+  },
+  "keywords": [
+    "agentpki",
+    "agent-identity",
+    "capability-scopes",
+    "paseto",
+    "rfc-9421"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentpki/sdk-scopes.git"
+  },
+  "homepage": "https://agentpki.dev/spec/scopes",
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
